@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  hms-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hms-frontend
+    ports:
+      - "3000:80"   # accesses frontend at http://localhost:3000
+    restart: unless-stopped
